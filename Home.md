@@ -1,13 +1,10 @@
-Here is the complete Markdown file with all content consolidated properly:
-
 ```markdown
 # Security Workstation Optimization Suite
 
 ## Overview
 A comprehensive performance tuning suite for Kali Linux and security-focused workstations. This documentation provides complete configuration, deployment, and optimization guidelines for professional security assessment environments.
 
-<details>
-<summary><strong>📋 Technical Specification</strong></summary>
+###  Technical Specification
 
 ## Technical Specification
 
@@ -83,6 +80,7 @@ This suite implements a three-layer optimization approach:
 ### Configuration Specifications
 
 #### Network Configuration
+
 ```yaml
 dns:
   primary_ipv4: "1.1.1.1"
@@ -104,6 +102,7 @@ tcp_ip:
 ```
 
 #### Application Configuration
+
 ```yaml
 desktop:
   launcher_directory: "~/.local/share/applications"
@@ -120,6 +119,7 @@ resources:
 ```
 
 #### System Configuration
+
 ```yaml
 kernel:
   parameters:
@@ -214,7 +214,8 @@ filesystem:
 
 </details>
 
-<details>
+</details>
+
 <summary><strong>🚀 Deployment Guide</strong></summary>
 
 ## Deployment Guide
@@ -625,4 +626,3 @@ This project is licensed under the **MIT License**. See the [LICENSE file](https
 ---
 
 *Documentation version: 1.0.0 | Last updated: December 2025 | [Edit this page](https://github.com/s4dwinner/security-workstation-optimization/wiki/_new)*
-```
